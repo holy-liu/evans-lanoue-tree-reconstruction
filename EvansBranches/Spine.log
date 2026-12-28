@@ -1,0 +1,5 @@
+'Spine.split_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spine.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spine.third_tag' depends on axioms: [propext, Quot.sound]
+'Spine.oriented_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spine.recover' depends on axioms: [propext, Classical.choice, Quot.sound]

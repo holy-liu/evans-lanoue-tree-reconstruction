@@ -1,0 +1,2 @@
+'Symmetry.two_planes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Symmetry.third' depends on axioms: [propext, Classical.choice, Quot.sound]

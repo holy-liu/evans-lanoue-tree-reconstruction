@@ -1,0 +1,21 @@
+import EvansMixed
+#print axioms ArmCuts.equal_of_not_inside
+#print axioms ArmCuts.large_sample
+#print axioms ArmCuts.same_loss
+#print axioms ArmCuts.localized
+#print axioms ArmCuts.correction
+#print axioms CentroidMix.high_product
+#print axioms CentroidMix.high_euler
+#print axioms CentroidMix.euler_product
+#print axioms CentroidMix.linearize
+#print axioms CentroidMix.columns
+#print axioms CentroidMix.outside
+#print axioms CentroidMix.dual
+#print axioms DegreeRigidity.factor
+#print axioms DegreeRigidity.one
+#print axioms DegreeRigidity.multiply
+#print axioms DegreeRigidity.power
+#print axioms DegreeRigidity.forest
+#print axioms DegreeRigidity.cross_degree
+#print axioms DegreeRigidity.no_perturbation
+#print axioms DegreeRigidity.rigidity

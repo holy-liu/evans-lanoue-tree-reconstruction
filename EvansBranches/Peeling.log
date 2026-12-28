@@ -1,0 +1,4 @@
+'Peeling.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Peeling.one_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Peeling.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Peeling.intervals' depends on axioms: [propext, Classical.choice, Quot.sound]

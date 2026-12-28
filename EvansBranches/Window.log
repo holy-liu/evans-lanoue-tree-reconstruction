@@ -1,0 +1,6 @@
+'Window.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.midpoint' depends on axioms: [propext, Quot.sound]
+'Window.two_stems' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.equal_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.unordered' depends on axioms: [propext, Classical.choice, Quot.sound]

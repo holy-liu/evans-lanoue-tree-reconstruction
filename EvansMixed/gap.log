@@ -1,0 +1,2 @@
+Naive lift minus true size-four contribution, by total drop: {4: 24, 5: -48, 6: 24}
+Two-window recovery agrees with direct subset spans. {'leaves': 9, 'columns': 3, 'rank': 3, 'unresolved': 0}

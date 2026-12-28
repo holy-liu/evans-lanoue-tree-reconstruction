@@ -1,0 +1,5 @@
+'Aggregate.integrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aggregate.cancel_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aggregate.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aggregate.balanced' depends on axioms: [propext, Quot.sound]
+'Aggregate.successive' depends on axioms: [propext, Classical.choice, Quot.sound]

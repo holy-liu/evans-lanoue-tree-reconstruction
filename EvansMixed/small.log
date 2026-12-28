@@ -1,0 +1,9 @@
+n 3 shapes 1 cumulative instances 2 full rank 2 rank improved to full 0
+n 4 shapes 2 cumulative instances 6 full rank 6 rank improved to full 0
+n 5 shapes 3 cumulative instances 12 full rank 12 rank improved to full 0
+n 6 shapes 7 cumulative instances 26 full rank 26 rank improved to full 0
+n 7 shapes 13 cumulative instances 52 full rank 52 rank improved to full 1
+n 8 shapes 32 cumulative instances 116 full rank 116 rank improved to full 11
+n 9 shapes 73 cumulative instances 262 full rank 262 rank improved to full 56
+exact equation and window checks 524 at z = 2 and 3
+No assertion failed. Only full-rank solutions were reported as recovered.

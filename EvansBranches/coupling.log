@@ -1,0 +1,6 @@
+'Resonance.complement' depends on axioms: [propext]
+'Resonance.square_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resonance.eliminate' depends on axioms: [propext, Quot.sound]
+'Resonance.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resonance.resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Resonance.orient' depends on axioms: [propext, Classical.choice, Quot.sound]

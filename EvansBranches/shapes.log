@@ -1,0 +1,9 @@
+3 1 {'at most five internal vertices': 1}
+4 2 {'at most five internal vertices': 2}
+5 3 {'at most five internal vertices': 3}
+6 7 {'at most five internal vertices': 7}
+7 13 {'at most five internal vertices': 13}
+8 32 {'no triples': 11, 'triples largest': 21}
+9 73 {'no triples': 20, 'triples largest': 17, 'four cherries, unique triple': 2, 'unique triple': 23, 'two triples, at most one outside cherry': 11}
+10 190 {'no triples': 51, 'triples largest': 43, 'unique triple': 56, 'partition 3+3+4': 9, 'two triples, at most one outside cherry': 25, 'three triples, unique four-side': 6}
+Total unweighted shapes checked: 321
