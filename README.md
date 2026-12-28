@@ -25,6 +25,17 @@ The [two standalone files for Left to Solve](Wiki/README.md) collect **57 named 
 
 The files cover finite tables, cancellation and inversion, cut identities under explicit hypotheses, linearization, dual certificates and polynomial degree bounds. The passage from arbitrary weighted trees and their probability laws to all the required hypotheses, the small-tree case analysis and the general uniqueness statement have no end-to-end Lean proof here.
 
+## Left to Solve contributions
+
+The Wiki recorded both files on 28 December 2026. The links below lead to the public contributions and to the corresponding source records. The Wiki marked both contributions `unverified` on receipt because it does not run Lean on this submission route. The local checks are documented above.
+
+| Contribution | Theorems | Other definitions | Source record |
+| --- | ---: | ---: | --- |
+| [I. Terminal losses and inversion](https://lefttoask.com/contribute/fa1baf1f05f5fff944fd) | 37 | 5 | [Wiki entry](https://wiki.lefttosolve.com/api/lemmas/fa1baf1f05f5fff944fd) |
+| [II. Centroid linearization and degree rigidity](https://lefttoask.com/contribute/703eee1d6dbfab070efb) | 20 | 4 | [Wiki entry](https://wiki.lefttosolve.com/api/lemmas/703eee1d6dbfab070efb) |
+
+## Reproduction
+
 For reproduction, each stage has its own `lakefile.toml`, toolchain pin, verification script and `SHA256SUMS`. The examples and enumerations use Python 3.10 or later with no third-party packages. The [combined audit](Wiki/README.md) uses Lean 4.33.1 and [Mathlib at the pinned revision](https://github.com/leanprover-community/mathlib4/tree/0df444a360eaa60ab8c11dca51a86af692955474).
 
 ## Background and credit
