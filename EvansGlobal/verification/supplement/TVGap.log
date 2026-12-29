@@ -1,0 +1,4 @@
+'ELModel.sign_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.sign_stat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.tv_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.stable_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

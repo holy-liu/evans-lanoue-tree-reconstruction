@@ -1,0 +1,4 @@
+'ELModel.splitReal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.splitReal_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.corresponding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.split_alignment' depends on axioms: [propext, Classical.choice, Quot.sound]

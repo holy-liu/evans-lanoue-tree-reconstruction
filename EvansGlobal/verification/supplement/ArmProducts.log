@@ -1,0 +1,5 @@
+'CenterCounts.arms_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterCounts.mem_cat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterCounts.grouped_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterCounts.grouped_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterCounts.product_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]

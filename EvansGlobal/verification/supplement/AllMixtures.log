@@ -1,0 +1,4 @@
+'ELModel.uniform_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.universal_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.entry_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.rounded' depends on axioms: [propext, Classical.choice, Quot.sound]

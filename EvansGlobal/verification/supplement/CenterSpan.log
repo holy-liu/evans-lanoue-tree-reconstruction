@@ -1,0 +1,7 @@
+'CenterCounts.share_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterCounts.share_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterCounts.vs_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterCounts.both_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterCounts.span_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.complement_zone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.center_span' depends on axioms: [propext, Classical.choice, Quot.sound]

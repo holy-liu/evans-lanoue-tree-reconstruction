@@ -1,0 +1,7 @@
+'JointKernel.Grid.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointKernel.Grid.sum_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointKernel.Grid.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointKernel.Grid.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointKernel.Grid.miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointKernel.grid_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointKernel.smaller_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

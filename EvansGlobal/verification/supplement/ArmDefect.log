@@ -1,0 +1,5 @@
+'CenterCounts.diff_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterCounts.defect_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterCounts.span_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterCounts.table_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenterCounts.code_eval' depends on axioms: [propext, Classical.choice, Quot.sound]

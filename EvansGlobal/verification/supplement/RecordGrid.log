@@ -1,0 +1,8 @@
+'PermutationLaw.even_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutationLaw.exchange_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutationLaw.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutationLaw.sum_numOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutationLaw.paired_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutationLaw.denom_pos' depends on axioms: [propext, Quot.sound]
+'ELModel.record_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.probability_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

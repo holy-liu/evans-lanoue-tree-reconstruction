@@ -1,0 +1,4 @@
+'ELModel.split_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.split_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.center_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.center_grove' depends on axioms: [propext, Classical.choice, Quot.sound]

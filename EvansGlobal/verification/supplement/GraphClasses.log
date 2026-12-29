@@ -1,0 +1,6 @@
+'ELModel.change_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.via_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.split_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.profile_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.equal_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.star' depends on axioms: [propext, Classical.choice, Quot.sound]

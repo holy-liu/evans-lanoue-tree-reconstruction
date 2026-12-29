@@ -1,0 +1,7 @@
+'FeasibleKernel.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleKernel.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleKernel.translated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleKernel.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleKernel.signed_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FeasibleKernel.difference' depends on axioms: [propext]
+'FeasibleKernel.projection' depends on axioms: [propext, Quot.sound]

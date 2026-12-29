@@ -1,0 +1,8 @@
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+OMA.solution {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj] (ℓ : Sym2 V → ℝ)
+  {V' : Type} [Fintype V'] [DecidableEq V'] (G' : SimpleGraph V') [DecidableRel G'.Adj] (ℓ' : Sym2 V' → ℝ) :
+  OMA.S_evans_lanoue_tree_from_random_subtree_lengths.IsReducedTree G ℓ →
+    OMA.S_evans_lanoue_tree_from_random_subtree_lengths.IsReducedTree G' ℓ' →
+      OMA.S_evans_lanoue_tree_from_random_subtree_lengths.lengthLaw G ℓ =
+          OMA.S_evans_lanoue_tree_from_random_subtree_lengths.lengthLaw G' ℓ' →
+        ∃ φ, ∀ e ∈ G.edgeSet, ℓ' (Sym2.map (⇑φ) e) = ℓ e

@@ -1,0 +1,16 @@
+{
+  "definition_and_statement_match": true,
+  "scope": "From namespace OMA through the type of theorem main, before the proof, using LF line endings and UTF-8",
+  "statement_sha256": "9994277d4050b02b824541cf2b9f26ee528b71405f6afda9bc71a23177de52d2",
+  "archive_candidate_sha256": "023367f102bf7f81eda0adce94d90ec38cd184f6ee0bf4c63c3ab4918a30dc10",
+  "standalone_sha256": "fda11aa6277b2c08548701e998dbc6b02ee3500e7ed6289f6287becb0b7730c0",
+  "manuscript_pdf_sha256": "8736f41f799582820d694ea1911acf50a3e6a445da99e009e6f61e8a93c9a82b",
+  "module_count_main": 136,
+  "module_count_with_supplements": 161,
+  "upstream_commit_checked": "1e6fbfedd99f4f2f1b5679dae241ce03c2d5ae26",
+  "first_solution_commit": "cbded499e2226bb5d0f3ec4befe29ec39e1da9f4",
+  "earlier_proof_sha256": "3384d84b632d3610744865d20fb5e977fd8e9f78bd75c1461f664e2006664b91",
+  "length_tool_sha256": "663d72de291a50aa0dd0c97bf536d87feda9ba4f8164a0cd2eab31618a5d7a4c",
+  "length_earlier": 461908,
+  "length_candidate": 314382
+}

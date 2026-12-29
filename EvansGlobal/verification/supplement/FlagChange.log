@@ -1,0 +1,6 @@
+'JointFlags.loss_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlags.split_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlags.rooted_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlags.rooted_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlags.focused' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlags.change_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

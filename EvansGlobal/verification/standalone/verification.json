@@ -1,0 +1,28 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib_target": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "method": "lean -j 2 -o; #print axioms; Lean.LeanChecker replayFromImports",
+  "standalone": true,
+  "modules": [
+    {
+      "name": "EvansLanoue",
+      "sha256": "fda11aa6277b2c08548701e998dbc6b02ee3500e7ed6289f6287becb0b7730c0",
+      "axiom_reports": 1,
+      "warnings": 0,
+      "olean": "087a46a9ac070d4ba70b3f4df7a8865893528a2c1207f7c851f0b38ac5ccbafd",
+      "log": "7c8ce90a6a4dc97571e91e7722b9ad21c524c73fb47ad8e62418682cd81be582",
+      "replay": "8ee1b90cfe69d55a7a2a82ea63578c15a47f4de663ddf11709ea4c751ca3b51d",
+      "compile_seconds": 135.91,
+      "replay_seconds": 53.12
+    }
+  ],
+  "complete": true,
+  "total_modules": 1,
+  "total_axiom_reports": 1,
+  "warnings": 0
+}

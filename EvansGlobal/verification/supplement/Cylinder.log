@@ -1,0 +1,6 @@
+'RecordGap.magnitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordGap.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordGap.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordGap.survive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordGap.separated_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]

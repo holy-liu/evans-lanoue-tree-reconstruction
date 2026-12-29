@@ -1,0 +1,5 @@
+'PrimeArms.specialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeArms.branch_irred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeArms.single_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeArms.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeArms.find_arm' depends on axioms: [propext, Classical.choice, Quot.sound]

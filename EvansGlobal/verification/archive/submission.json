@@ -1,0 +1,10 @@
+{
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/402697",
+  "number": 402697,
+  "created_at": "2026-12-29T09:00:47Z",
+  "commit": "06d7d54bc77d0a013ee40926aa667fa2663b8430",
+  "author": "holy-liu",
+  "file": "proofs/evans-lanoue-tree-from-random-subtree-lengths.lean",
+  "sha256": "023367f102bf7f81eda0adce94d90ec38cd184f6ee0bf4c63c3ab4918a30dc10",
+  "blob": "5491a2b16b5e4ab6dd6fbf5a26e402318c3e9302"
+}

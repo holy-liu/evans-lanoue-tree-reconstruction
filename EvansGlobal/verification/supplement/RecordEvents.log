@@ -1,0 +1,8 @@
+'RecordGap.time_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordGap.all_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordGap.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordGap.raw_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.stat_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.stat_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.stat_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELModel.separated_event' depends on axioms: [propext, Classical.choice, Quot.sound]

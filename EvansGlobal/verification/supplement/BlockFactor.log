@@ -1,0 +1,3 @@
+'RecordGap.power_factorial' depends on axioms: [propext, Quot.sound]
+'RecordGap.split_freq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecordGap.common' depends on axioms: [propext, Classical.choice, Quot.sound]

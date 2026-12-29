@@ -1,0 +1,6 @@
+'JointFlags.on_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlags.change_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlags.single_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlags.base_mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlags.other_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlags.by_type' depends on axioms: [propext, Classical.choice, Quot.sound]

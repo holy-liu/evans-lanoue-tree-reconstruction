@@ -1,0 +1,8 @@
+'JointFlags.run_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlags.run_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlags.run_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlags.run_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlags.run_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlags.run_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlags.run_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointFlags.run_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
