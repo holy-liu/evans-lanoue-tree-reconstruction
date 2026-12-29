@@ -6,5 +6,8 @@
   "author": "holy-liu",
   "file": "proofs/evans-lanoue-tree-from-random-subtree-lengths.lean",
   "sha256": "023367f102bf7f81eda0adce94d90ec38cd184f6ee0bf4c63c3ab4918a30dc10",
-  "blob": "5491a2b16b5e4ab6dd6fbf5a26e402318c3e9302"
+  "blob": "5491a2b16b5e4ab6dd6fbf5a26e402318c3e9302",
+  "official_check": "https://github.com/lefttosolve2/open-math-agents/actions/runs/52487531830/job/162377187704",
+  "check_completed_at": "2026-12-29T09:07:50Z",
+  "check_conclusion": "success"
 }

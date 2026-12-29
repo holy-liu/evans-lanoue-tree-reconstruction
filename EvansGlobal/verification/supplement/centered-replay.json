@@ -1,0 +1,59 @@
+{
+  "method": "Lean 4.33.1 replayFromImports with local compiled modules. Each completion message was emitted after replay returned successfully.",
+  "modules": [
+    {
+      "module": "ArmLengths",
+      "source_sha256": "ab82c70938c70d178785b830a2bc302bc33226f978039bb213202a87cf8be339",
+      "olean_sha256": "92230d231be190939387c2b242396dc27eefc474e5c2e5734be70506ef93c7f9",
+      "output": "Replayed ArmLengths"
+    },
+    {
+      "module": "ArmDefect",
+      "source_sha256": "bc7280aca4f8e012a3fc64d0bb8201fd3111cacd5637ab7d11775640a0d5ddd9",
+      "olean_sha256": "63d842eb79318156a862425d85b50a3a767534b29b7b37f6ad0b30977788c2a3",
+      "output": "Replayed ArmDefect"
+    },
+    {
+      "module": "ArmProducts",
+      "source_sha256": "b5fe6877924a45982b4a1700842cf61ac53f30af8532a186e54c8ed5f104b7c2",
+      "olean_sha256": "378affa2ca0cb09a5326c0a6214ebe472dabbd5f088fadd784fa5c17fb43dd81",
+      "output": "Replayed ArmProducts"
+    },
+    {
+      "module": "CenterGrove",
+      "source_sha256": "fcc1f7f6c4a36fd498795151ababcc579da8a4cfd4914ae4205d447a52d3f466",
+      "olean_sha256": "5ca953d3a636a8ecb31a4bbbc53035ae498af83a847df4ff99f2854e7349988f",
+      "output": "Replayed CenterGrove"
+    },
+    {
+      "module": "CenterSpan",
+      "source_sha256": "233a3d35c8beb77290b00c95315dcf7f73f1352a6b31f18d93266d5c875a9dcd",
+      "olean_sha256": "809860a0af263f358c020157daf3be9066df737dee85b9d85b9653ed568fcbeb",
+      "output": "Replayed CenterSpan"
+    },
+    {
+      "module": "FlagFold",
+      "source_sha256": "56ef9d7b82b0846983ab32da82876ea4f56ad6895ee325cffcc5509211388676",
+      "olean_sha256": "68a97062bfe01de1100b55fb529f56d99705ca9b2bb877950ecdebc1b65787f0",
+      "output": "Replayed FlagFold"
+    },
+    {
+      "module": "FlagChange",
+      "source_sha256": "79edd75d65c1fa45b05c7ddc7c13dd8c97636f5bcfba723b915f66df273b4337",
+      "olean_sha256": "c5f1cd8d6fcd8adcda5e1052dd8cabed349061279d10ef40ec2a70ad4a2f5a20",
+      "output": "Replayed FlagChange"
+    },
+    {
+      "module": "FlagType",
+      "source_sha256": "13e2c559477980ced295a6113f3ad60f2fe086568d96d384856ab7f89e4225db",
+      "olean_sha256": "bdf2e903e93486ed6e075d976b664c9db414a446987439c001a14d4ecf064958",
+      "output": "Replayed FlagType"
+    },
+    {
+      "module": "FlagFormula",
+      "source_sha256": "3a5bbb30a5ee375649abd8f4789a06d718b998f392830ae6aa07e5fb0244efe0",
+      "olean_sha256": "37c81bbb8273cdd0efddf46324d06e270cd303d9630813b428a0ce4f83c9ea84",
+      "output": "Replayed FlagFormula"
+    }
+  ]
+}

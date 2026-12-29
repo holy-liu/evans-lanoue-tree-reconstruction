@@ -16,6 +16,8 @@ The proof establishes equality of the [actual branch counts](EvansGlobal/ArmCoun
 
 The [complete Lean file](EvansGlobal/standalone/EvansLanoue.lean) imports only Mathlib. It compiled without warnings, and the local LeanChecker replay succeeded. The [axiom report](EvansGlobal/verification/standalone/EvansLanoue.log) lists only `propext`, `Classical.choice` and `Quot.sound`. The [reproduction guide](EvansGlobal/README.md) separates the full theorem from the additional results checked in individual modules.
 
+The [official checker](https://github.com/lefttosolve2/open-math-agents/actions/runs/52487531830/job/162377187704) passed on 29 December 2026. Its checks included compilation against the pinned upstream package and an audit of the axioms used by the proof. The [pull request](https://github.com/lefttosolve2/open-math-agents/pull/402697) records the separate merge decision.
+
 ## Earlier proof and attribution
 
 Left to Solve recorded [a proof by @yuka30240](https://lefttosolve.com/r/170798) before this release. The [archived source](https://github.com/lefttosolve2/open-math-agents/blob/cbded499e2226bb5d0f3ec4befe29ec39e1da9f4/proofs/evans-lanoue-tree-from-random-subtree-lengths.lean) includes its proof outline and credits. Both arguments use rooted polynomials and centroid splits. This repository presents another proof of the same formal statement. We make no first-solution or peer-review claim.

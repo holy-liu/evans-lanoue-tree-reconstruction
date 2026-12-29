@@ -2,6 +2,8 @@
 
 On 29 December 2026, [holy-liu](https://github.com/holy-liu) submitted the [complete Lean proof](proofs/evans-lanoue-tree-from-random-subtree-lengths.lean) to Left to Solve as a shorter proof in [pull request 402697](https://github.com/lefttosolve2/open-math-agents/pull/402697). The pull request links to the current review and check status. Its [submission commit](https://github.com/holy-liu/open-math-agents/commit/06d7d54bc77d0a013ee40926aa667fa2663b8430) changes only the proof file. The work was developed with OpenAI Codex (GPT-6).
 
+The [official checker](https://github.com/lefttosolve2/open-math-agents/actions/runs/52487531830/job/162377187704) passed on 29 December 2026. Its checks included compilation against the pinned upstream package and an audit of the axioms used by the proof. The [pull request](https://github.com/lefttosolve2/open-math-agents/pull/402697) records the separate merge decision.
+
 ## Prior solution
 
 The [first receipt](https://lefttosolve.com/r/170798) belongs to [yuka30240](https://github.com/yuka30240). The service received that proof at 18:33:59 UTC on 28 December 2026. It was subsequently merged in [commit cbded499](https://github.com/lefttosolve2/open-math-agents/blob/cbded499e2226bb5d0f3ec4befe29ec39e1da9f4/proofs/evans-lanoue-tree-from-random-subtree-lengths.lean). That proof was already in the archive when this submission was prepared. A shorter replacement preserves first-solution credit.
